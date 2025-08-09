@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css"/>
+  <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css"/>
+
+  <link rel="stylesheet" href="../src/styles/styles.css">
+  <script src="../src/script/script.js"></script>
+</head>
+<body>
+    
+  <div id="container">
+     
+    <form id="frmlogin" class="p-3" onsubmit="loginClick(event)">
+       <span></span>
+      <div class="form-switch mb-3">
+        <input type="checkbox" class="form-check-input" id="themecheckbox" onchange="themeChange()" />
+        <label for="themecheckbox"style="font-weight:bold">Dark</label>
+      </div>
+
+      <span class="d-flex align-items-center mb-3">
+        <i class="bi bi-person-fill me-2"></i>User Login
+      </span>
+
+      <dl>
+        <dt>User Name</dt>
+        <dd><input type="text"onkeyup="verifyName()" class="form-control" id="username" /></dd>
+        <dd id="error1"></dd>
+       
+        <dt>Password</dt>
+        <dd><input type="password" class="form-control" id="password" /></dd>
+        <dd id="error2"></dd>
+      </dl>
+
+      <button type="submit" class="btn btn-dark w-100" id="btn"onclick="loginClick()">Login</button>
+    </form>
+  </div>
+</body>
+</html>
